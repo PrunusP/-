@@ -1,5 +1,7 @@
 ###题目：
 [upl-image-preview uuid=b98c0ef6-574f-445d-a562-9c76a2c52bb9 url=https://discuss.517coding.com/assets/files/2026-07-24/1784902030-782042-2026-07-24-100619.png alt={TEXT?}]
+![Uploading 截屏2026-07-24 下午10.06.19.png…]()
+
 
 ### 思路：
 **1 可知，对于k个堆放点数，可以求这时能堆放的最大石头数量：**
