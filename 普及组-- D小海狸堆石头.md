@@ -1,11 +1,11 @@
 ###题目：
-[题目传送门]{url=https://discuss.517coding.com/assets/files/2026-07-24/1784902030-782042-2026-07-24-100619.png}
+[题目传送门]{https://discuss.517coding.com/assets/files/2026-07-24/1784902030-782042-2026-07-24-100619.png}
 
 
 ### 思路：
 **1 可知，对于k个堆放点数，可以求这时能堆放的最大石头数量：**
     如图，建立平面直角坐标系，x轴表示点的编号，y轴表示点所对的石头堆放个数
-[图]{upl-image-preview uuid=dac31599-79fe-49b5-b1db-b8dc99c63132 url=https://discuss.517coding.com/assets/files/2026-07-22/1784723171-523817-6871784722526-pic.png alt={TEXT?}}
+[图]{https://discuss.517coding.com/assets/files/2026-07-22/1784723171-523817-6871784722526-pic.png }
 
   由于要求这时能堆放的最大石头数量，以点（1，h）为起始点；由于两个相邻点的石头高度差值不能超过1，以点（k，1）为结束点。
 
@@ -47,7 +47,7 @@ $$
 
    不难想到可以这样：
 
-[图]{upl-image-preview uuid=8c6d46c2-512a-4468-a80c-efe0f7873357 url=https://discuss.517coding.com/assets/files/2026-07-22/1784727311-37522-image.png alt={TEXT?}}
+[图]{https://discuss.517coding.com/assets/files/2026-07-22/1784727311-37522-image.png}
 
 类似这样把石头一块块拿掉
     ~~不会写证明（）~~
